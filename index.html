@@ -26,12 +26,12 @@
 .waitlist #wait-other-label{display:block;margin-top:12px}.waitlist [hidden]{display:none!important}
 .wait-submit{padding:13px 18px;border:0;border-radius:13px;background:#d5b0ff;color:#241831;font-size:14px;font-weight:800;cursor:pointer}.wait-submit:disabled{opacity:.45;cursor:not-allowed}.wait-submit:disabled:hover{background:#d5b0ff}.wait-submit:hover{background:#e6cdff}
 /* Ajustes: centralização do topo e formulário sob demanda */
-.hero h1,.hero .sub,.hero .lead{text-wrap:balance}
+.hero h1,.hero .sub{text-wrap:balance}
 .eyebrow{padding-left:.16em}
 .sub{line-height:1.5}
 .intro-note{text-wrap:balance}
-.hero .sub{font-size:16px;font-weight:700;color:#f1e3ff}.hero .lead{max-width:430px}
-@media(max-width:480px){.hero .sub{font-size:clamp(13px,3.9vw,15px)}.hero .lead{max-width:310px;font-size:14.5px}}
+.hero .sub{font-size:16px;font-weight:700;color:#f1e3ff}.hero .lead{max-width:none;margin-top:18px;text-align:left}
+@media(max-width:480px){.hero .sub{font-size:clamp(13px,3.9vw,15px)}}
 .cta-row{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}
 .cta-row .cta{margin-top:0;padding:8px 0 3px}
 .cta.alt{color:#d0bfdc;border-bottom-color:#74528e;font-weight:700}
@@ -74,7 +74,7 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 <div class="section-head">✦ Por onde começar?</div>
 <section class="cards" aria-label="Links e projetos">
 <a class="card destaque" href="app/index.html"><div class="card-top"><h2>📱 Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de depender da minha cabeça pra lembrar de tudo. Ela parece um navegador com 27 abas abertas!</p><p>Aí criei um app pra guardar contas, compromissos e tarefas. Ele já me ajuda a fechar algumas dessas abas. 👀</p><span class="cta">Clique aqui pra ver como →</span></a>
-<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2>⚙️ Automações sob medida</h2><span class="arrow">→</span></div><p>Sabe aquela tarefa chata que você repete todo santo dia? Talvez o computador possa fazer no seu lugar. Vale pra você e pro seu negócio.</p><span class="cta">Me conta qual é a sua →</span></button>
+<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2>⚙️ Automações sob medida</h2><span class="arrow">→</span></div><p>Sabe aquela tarefa chata que você repete todo santo dia? Vamos automatizar! Vale pra você e pro seu negócio.</p><span class="cta">Me conta qual é a sua →</span></button>
 <a class="card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer"><div class="card-top"><h2>📸 Bastidores no Instagram</h2><span class="arrow">↗</span></div><p>Minha rotina, meus bugs e o app tomando forma. A vida real, do jeito que ela é.</p><span class="cta">Me acompanha por lá →</span></a>
 </section>
 <dialog id="contato" class="waitlist" aria-labelledby="contato-titulo">
