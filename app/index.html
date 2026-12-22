@@ -59,6 +59,7 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 .hero-action{margin-top:22px}.hero-action small{display:block;margin-top:11px;font-size:12px;color:var(--muted)}
 .wait-submit.big{padding:16px 26px;font-size:16px;border-radius:15px}
 .wait-submit.big:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.cards .card{background:linear-gradient(125deg,#543575,#332046);border-color:#74528e}
 .story{display:flex;gap:17px;align-items:flex-start}.story .avatar{width:78px;height:78px;flex-shrink:0;margin:0;border-width:3px}
 .story p{margin:0 0 11px;font-size:14px;line-height:1.65;color:#e2d2ed}
 .end-action{text-align:center;margin-top:30px}
@@ -68,26 +69,30 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 .thought{min-height:66px}.thought.ops{color:#ffc2d6}
 @media(max-width:370px){.thought{min-height:92px}}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Celular: emoji com largura fixa nos títulos e fim de frase sem palavra ou emoji sozinho */
+.card h2{display:flex;align-items:flex-start;gap:8px;line-height:1.35}.card h2 .ic{flex:none;width:1.4em;text-align:center;letter-spacing:0}
+.card p{text-wrap:pretty}
+.cel{display:none}@media(max-width:480px){.cel{display:inline}}
 </style>
 </head>
 <body><main class="wrap">
 <header class="top"><a class="brand" href="../index.html" style="text-decoration:none">← VOLTAR AO INÍCIO</a><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
-<section class="hero" aria-label="Apresentação"><p class="eyebrow">O ORGANIZADOR DA VIDA REAL</p><h1>Vida em Debug</h1><p class="sub">Contas, tarefas e compromissos num lugar só, um dia por vez.</p><p class="lead">Pra quem vive com 27 abas abertas na cabeça e não precisa de mais um app cobrando perfeição. 💜</p><div class="hero-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Entrar na lista 💜</button><small>O app ainda está em teste. Eu te aviso quando abrir.</small></div></section>
+<section class="hero" aria-label="Apresentação"><p class="eyebrow">O ORGANIZADOR DA VIDA REAL</p><h1>Vida em Debug</h1><p class="sub">Contas, tarefas e compromissos num lugar só, um&nbsp;dia&nbsp;por&nbsp;vez.</p><p class="lead">Pra quem vive com 27 abas abertas na cabeça e não precisa de mais um app cobrando&nbsp;perfeição.&nbsp;💜</p><div class="hero-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Entrar na lista 💜</button><small>O app ainda está em teste. Eu te aviso quando abrir.</small></div></section>
 <div class="section-head">✦ O que ele organiza</div>
 <section class="cards" aria-label="O que o app faz">
-<div class="card"><h2>💸 Contas</h2><p>Veja o que vence, o que atrasou e quando o dinheiro pode faltar nos próximos meses.</p></div>
-<div class="card"><h2>📅 Compromissos</h2><p>Sua agenda e o vencimento das contas no mesmo calendário.</p></div>
-<div class="card"><h2>✅ Tarefas e projetos</h2><p>Tire as ideias da cabeça e escolha até 3 passos para focar no dia.</p></div>
+<div class="card"><h2><span class="ic" aria-hidden="true">💸</span>Contas</h2><p>Veja o que vence, o que atrasou e quando o dinheiro pode faltar nos&nbsp;próximos&nbsp;meses.</p></div>
+<div class="card"><h2><span class="ic" aria-hidden="true">📅</span>Compromissos</h2><p>Sua agenda e o vencimento das contas no&nbsp;mesmo&nbsp;calendário.</p></div>
+<div class="card"><h2><span class="ic" aria-hidden="true">✅</span>Tarefas e projetos</h2><p>Tire as ideias da cabeça e escolha até 3 passos para focar&nbsp;no&nbsp;dia.</p></div>
 </section>
-<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
+<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não&nbsp;encontrado.&nbsp;😂</p></section>
 <div class="section-head">✦ Quem está por trás</div>
-<section class="story" aria-label="Sobre a Thati"><div class="avatar" id="avatar">💜</div><div><p><strong>Prazer, eu sou a Thati! 👋</strong> Desenvolvedora, CLT, estudante, empreendedora e neurodivergente.</p><p>Criei o Vida em Debug pra minha própria rotina, pra lembrar dos boletos e compromissos e saber o que fazer primeiro.</p><p>Ele não promete resolver a sua vida. É um debug diário: um pouquinho por dia, sem precisar ser perfeito.</p><a class="cta" id="instagram-card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram →</a></div></section>
+<section class="story" aria-label="Sobre a Thati"><div class="avatar" id="avatar">💜</div><div><p><strong>Prazer, eu sou a&nbsp;Thati!&nbsp;👋</strong> Desenvolvedora, CLT, estudante, empreendedora e neurodivergente.</p><p>Criei o Vida em Debug pra minha própria rotina, pra lembrar dos boletos e compromissos e saber o&nbsp;que&nbsp;fazer&nbsp;primeiro.</p><p>Ele não promete resolver a sua vida. É um debug diário: um pouquinho por dia, sem precisar ser perfeito.</p><a class="cta" id="instagram-card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram →</a></div></section>
 <div class="end-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Quero testar 💜</button></div>
 <dialog id="lista-de-espera" class="waitlist" aria-labelledby="wait-title">
 <button type="button" class="wait-close" id="wait-close" aria-label="Fechar">✕</button>
 <div class="wait-inner">
 <h2 id="wait-title">🧠 Sua vida tem abas demais?</h2>
-<p>Entre na lista de interesse do Vida em Debug e seja uma das primeiras pessoas a testar! 💜</p>
+<p>Entre na lista de interesse do Vida em Debug e seja uma das primeiras pessoas a&nbsp;testar!&nbsp;💜</p>
 <form id="central-waitlist-form">
 <label for="wait-name">Seu nome <span aria-hidden="true">*</span></label><input id="wait-name" name="nome" required maxlength="100" autocomplete="name" placeholder="Como posso te chamar?">
 <label for="wait-email">Seu e-mail <span aria-hidden="true">*</span></label><input id="wait-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="voce@exemplo.com">

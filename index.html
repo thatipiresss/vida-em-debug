@@ -30,7 +30,7 @@
 .eyebrow{padding-left:.16em}
 .sub{line-height:1.5}
 .intro-note{text-wrap:balance}
-.hero .sub{font-size:16px;font-weight:700;color:#f1e3ff}.hero .lead{max-width:none;margin-top:18px}.hero .lead span{display:block;text-wrap:balance}.hero .lead span+span{margin-top:6px}
+.hero .sub{font-size:16px;font-weight:700;color:#f1e3ff}.hero .lead{max-width:none;margin-top:18px}.hero .lead span{display:block;text-wrap:balance}.hero .lead span+span{margin-top:8px}
 @media(max-width:480px){.hero .sub{font-size:clamp(13px,3.9vw,15px)}}
 .cta-row{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}
 .cta-row .cta{margin-top:0;padding:8px 0 3px}
@@ -65,17 +65,21 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 @media(max-width:370px){.thought{min-height:92px}}
 .cards{grid-template-columns:minmax(0,1fr)}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Celular: emoji com largura fixa nos títulos e fim de frase sem palavra ou emoji sozinho */
+.card h2{display:flex;align-items:flex-start;gap:8px;line-height:1.35}.card h2 .ic{flex:none;width:1.4em;text-align:center;letter-spacing:0}
+.card p{text-wrap:pretty}
+.cel{display:none}@media(max-width:480px){.cel{display:inline}}
 </style>
 </head>
 <body><main class="wrap">
 <header class="top"><span class="brand">✦ VIDA EM DEBUG</span><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
-<section class="hero" aria-label="Apresentação"><div class="avatar" id="avatar" aria-label="Espaço para a foto da Thati">💜</div><p class="eyebrow">PRAZER, EU SOU A</p><h1>Thati! <span aria-hidden="true">👋</span></h1><p class="sub">Dev, empreendedora e impulsiva.<br>Crio ferramentas pra organizar a vida real.</p><p class="lead"><span>Tentando resolver meus próprios bugs e deixar a vida mais leve.</span> <span>Se algo que eu descobrir ajudar a sua também, melhor ainda! 💜</span></p></section>
-<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 UM POUQUINHO DA MINHA CABEÇA</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
+<section class="hero" aria-label="Apresentação"><div class="avatar" id="avatar" aria-label="Espaço para a foto da Thati">💜</div><p class="eyebrow">PRAZER, EU SOU A</p><h1>Thati! <span aria-hidden="true">👋</span></h1><p class="sub">Dev, empreendedora e impulsiva.<br>Crio ferramentas pra organizar a&nbsp;vida&nbsp;real.</p><p class="lead"><span>Tentando resolver meus próprios bugs <br class="cel">e deixar a vida mais&nbsp;leve.</span> <span>Se algo que eu descobrir ajudar <br class="cel">a sua também, melhor&nbsp;ainda!&nbsp;💜</span></p></section>
+<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 UM POUQUINHO DA MINHA CABEÇA</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não&nbsp;encontrado.&nbsp;😂</p></section>
 <div class="section-head">✦ Por onde começar?</div>
 <section class="cards" aria-label="Links e projetos">
-<a class="card destaque" href="app/index.html"><div class="card-top"><h2>📱 Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de depender da minha cabeça pra lembrar de tudo. Ela parece um navegador com 27 abas abertas!</p><p>Aí criei um app pra guardar contas, compromissos e tarefas. Ele já me ajuda a fechar algumas dessas abas. 👀</p><span class="cta">Clique aqui pra ver como →</span></a>
-<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2>⚙️ Automações sob medida</h2><span class="arrow">→</span></div><p>Sabe aquela tarefa chata que você repete todo santo dia? Vamos automatizar! Vale pra você e pro seu negócio.</p><span class="cta">Me conta qual é a sua →</span></button>
-<a class="card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer"><div class="card-top"><h2>📸 Bastidores no Instagram</h2><span class="arrow">↗</span></div><p>Minha rotina, meus bugs e o app tomando forma. A vida real, do jeito que ela é.</p><span class="cta">Me acompanha por lá →</span></a>
+<a class="card destaque" href="app/index.html"><div class="card-top"><h2><span class="ic" aria-hidden="true">📱</span>Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de depender da minha cabeça pra lembrar de tudo. Ela parece um navegador com 27&nbsp;abas&nbsp;abertas!</p><p>Aí criei um app pra guardar contas, compromissos e tarefas. Ele já me ajuda a fechar algumas&nbsp;dessas&nbsp;abas.&nbsp;👀</p><span class="cta">Clique aqui pra ver como →</span></a>
+<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2><span class="ic" aria-hidden="true">⚙️</span>Automações sob medida</h2><span class="arrow">→</span></div><p>Sabe aquela tarefa chata que você repete todo santo dia? Vamos automatizar! Vale pra você e&nbsp;pro&nbsp;seu&nbsp;negócio.</p><span class="cta">Me conta qual é a sua →</span></button>
+<a class="card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer"><div class="card-top"><h2><span class="ic" aria-hidden="true">📸</span>Bastidores no Instagram</h2><span class="arrow">↗</span></div><p>Minha rotina, meus bugs e o app tomando forma. A&nbsp;vida&nbsp;real, do&nbsp;jeito&nbsp;que&nbsp;ela&nbsp;é.</p><span class="cta">Me acompanha por lá →</span></a>
 </section>
 <dialog id="contato" class="waitlist" aria-labelledby="contato-titulo">
 <button type="button" class="wait-close" data-fechar aria-label="Fechar">✕</button>
