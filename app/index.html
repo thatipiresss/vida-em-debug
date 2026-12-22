@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1b1229">
+<title>Vida em Debug | O organizador da vida real</title><meta name="description" content="Contas, tarefas e compromissos num lugar só, um dia por vez. Entre na lista para testar o Vida em Debug."><meta property="og:type" content="website"><meta property="og:url" content="https://www.vidaemdebug.com.br/app/"><meta property="og:title" content="Vida em Debug | O organizador da vida real"><meta property="og:description" content="Contas, tarefas e compromissos num lugar só, um dia por vez."><meta property="og:image" content="https://www.vidaemdebug.com.br/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#140f20;--panel:#241831;--panel2:#30203e;--ink:#faf5ff;--muted:#d0bfdc;--accent:#c69aff;--stroke:#59436d}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#53346c 0%,#22152f 42%,#140f20 80%);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,black,transparent 80%)}.wrap{position:relative;max-width:590px;margin:auto;padding:26px 19px 48px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:31px}.brand{font-weight:800;letter-spacing:.13em;font-size:11px;color:#e3c8ff}.status{font-size:11px;color:#bda4d0;border:1px solid #664d78;border-radius:20px;padding:7px 11px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#caa6f3;margin-right:5px}.hero{text-align:center}.avatar{width:112px;height:112px;border-radius:50%;margin:auto;display:grid;place-items:center;font-size:43px;background:linear-gradient(135deg,#b78beb,#51346d);border:5px solid #eee0ff;box-shadow:0 12px 50px #a25aff55;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover}.eyebrow{color:#d5b7ef;font-size:12px;letter-spacing:.16em;font-weight:700;margin:23px 0 8px}h1{font-size:clamp(30px,7vw,42px);line-height:1.1;margin:0 0 12px;letter-spacing:-.045em}.sub{color:#e0caee;font-size:15px;margin:0 0 12px}.lead{color:#d4c4df;line-height:1.65;font-size:15px;max-width:470px;margin:0 auto}.thoughts{margin:27px auto 20px;padding:19px 15px 17px;border:1px solid #74528e;border-radius:22px;background:linear-gradient(145deg,#3e2953,#24192f);box-shadow:0 14px 40px #0003;text-align:left}.thoughts-head{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#e8d4fb;font-size:12px;font-weight:800;letter-spacing:.07em}.pill{font-size:10px;border:1px solid #8866a2;border-radius:99px;padding:5px 8px;color:#d3b7eb}.thought{min-height:58px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;font-weight:700;line-height:1.4;padding:8px 3px;transition:opacity .25s,transform .25s}.thought.fade{opacity:0;transform:translateY(5px)}.intro-note{color:#bea8cf;font-size:12px;margin:0;text-align:center}.section-head{display:flex;align-items:center;gap:9px;margin:29px 0 15px;font-size:14px;font-weight:800;color:#ead9f7}.section-head:after{content:"";height:1px;flex:1;background:#674b7c}.cards{display:grid;gap:13px}.card{position:relative;display:block;text-decoration:none;color:inherit;padding:21px 19px 20px;border-radius:22px;border:1px solid #624879;background:linear-gradient(125deg,#3b2750,#281b36);box-shadow:0 10px 28px #0002;transition:transform .2s,border-color .2s}.card:nth-child(2){background:linear-gradient(125deg,#543575,#332046)}.card:nth-child(3){background:linear-gradient(125deg,#322342,#241b34)}.card:nth-child(4){background:linear-gradient(125deg,#402a4d,#291e38)}a.card:hover,a.card:focus-visible{transform:translateY(-2px);border-color:#d2a7ff;outline:none}.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.card h2{font-size:17px;margin:0;letter-spacing:-.02em}.card p{font-size:13.5px;line-height:1.6;color:#e2d2ed;margin:11px 0 0}.tag{font-size:10px;font-weight:800;white-space:nowrap;background:#b892dd26;border:1px solid #8b69a8;border-radius:20px;padding:6px 8px;color:#e2c8fa}.arrow{color:#dbb7ff;font-size:20px}.card.disabled{cursor:default}.social{display:flex;justify-content:center;gap:12px;margin-top:28px}.social a{border:1px solid #6a517e;color:#e8d5fa;text-decoration:none;border-radius:30px;padding:11px 18px;font-size:13px;font-weight:700}.social a:hover{background:#49305d}footer{text-align:center;color:#ae98be;font-size:12px;line-height:1.7;margin-top:34px}.notice{display:none;position:fixed;bottom:18px;left:18px;right:18px;max-width:520px;margin:auto;background:#f4eaff;color:#32223d;padding:14px 18px;border-radius:14px;box-shadow:0 8px 30px #0007;text-align:center;font-size:13px;z-index:10}.notice.show{display:block}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Layout responsivo do bloco de pensamentos */
+@media (max-width: 480px) {
+  .thoughts-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .thoughts-head > span:first-child { letter-spacing: .03em; line-height: 1.5; }
+  .pill { align-self: flex-start; white-space: nowrap; }
+}
+.cta{display:inline-block;margin-top:14px;font-size:13px;font-weight:800;color:#eed0ff;border-bottom:1px solid #a87cc9;padding-bottom:3px}.card[data-pending]{cursor:pointer}
+
+.waitlist{margin-top:30px;padding:23px 19px;border:1px solid #74528e;border-radius:22px;background:linear-gradient(145deg,#3e2953,#24192f)}
+.waitlist h2{font-size:20px;margin:0 0 10px}.waitlist .wait-inner>p{font-size:13.5px;color:#e2d2ed;line-height:1.6;margin:0 0 20px}
+.waitlist form{display:grid;gap:9px}.waitlist form>label{font-size:13px;font-weight:700;margin-top:7px}
+.waitlist input:not([type=checkbox]),.waitlist textarea{width:100%;padding:12px;border-radius:11px;border:1px solid #8866a2;background:#21152e;color:#fff;font:inherit;font-size:14px}
+.waitlist input:focus-visible,.waitlist textarea:focus-visible{outline:2px solid #c69aff;outline-offset:2px}
+.waitlist fieldset{border:0;border-top:1px solid #674b7c;margin:15px 0 0;padding:15px 0 0;min-width:0}
+.waitlist legend{font-size:14px;font-weight:800;padding:0 7px 0 0}.waitlist .field-hint{font-size:12px;color:#d0bfdc;line-height:1.5;margin:5px 0 12px}
+.waitlist .check{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.5;margin:9px 0;cursor:pointer}
+.waitlist .check input{margin-top:3px;accent-color:#c69aff;flex-shrink:0}
+.waitlist #wait-other-label{display:block;margin-top:12px}.waitlist [hidden]{display:none!important}
+.wait-submit{padding:13px 18px;border:0;border-radius:13px;background:#d5b0ff;color:#241831;font-size:14px;font-weight:800;cursor:pointer}.wait-submit:disabled{opacity:.45;cursor:not-allowed}.wait-submit:disabled:hover{background:#d5b0ff}.wait-submit:hover{background:#e6cdff}
+/* Ajustes: centralização do topo e lista de espera sob demanda */
+.hero h1,.hero .sub,.hero .lead{text-wrap:balance}
+.eyebrow{padding-left:.16em}
+.sub{line-height:1.5}
+.sub .nw{white-space:nowrap;font-size:clamp(13px,3.7vw,15px)}
+.intro-note{text-wrap:balance}
+.hero .lead{max-width:500px}
+.cta-row{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}
+.cta-row .cta{margin-top:0;padding:8px 0 3px}
+.cta.alt{color:#d0bfdc;border-bottom-color:#74528e;font-weight:700}
+dialog.waitlist{margin:auto;padding:0;width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;color:inherit;box-shadow:0 20px 70px #000a}
+dialog.waitlist::backdrop{background:#0b0614cc;backdrop-filter:blur(3px)}
+body:has(dialog.waitlist[open]){overflow:hidden}
+.wait-inner{padding:23px 19px}
+.wait-inner>h2{padding-right:38px}
+.wait-inner.is-done>h2,.wait-inner.is-done>p,.wait-inner.is-done>form{display:none}
+.wait-done{display:none;text-align:center;padding:34px 8px 14px}
+.wait-inner.is-done .wait-done{display:block}
+.wait-done .done-emoji{font-size:46px;line-height:1;margin-bottom:14px}
+.wait-done h2{font-size:22px;margin:0 0 10px;padding:0}
+.wait-done p{font-size:14.5px;line-height:1.65;color:#e2d2ed;margin:0 auto 22px;max-width:380px;text-wrap:balance}
+.wait-done p span{display:block;text-wrap:balance}
+.wait-done .cta{margin:18px 0 0}
+.wait-close{position:sticky;top:8px;display:grid;place-items:center;width:34px;height:34px;margin:8px 8px -42px auto;border:1px solid #8866a2;border-radius:50%;background:#21152e;color:#f1e3ff;font-size:16px;line-height:1;cursor:pointer;z-index:2}
+.wait-close:hover{background:#30203e}
+.wait-close:focus-visible,.wait-cancel:focus-visible{outline:2px solid #c69aff;outline-offset:2px}
+.wait-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:6px}
+.wait-cancel{background:none;border:0;color:#d0bfdc;font:inherit;font-size:13px;font-weight:700;text-decoration:underline;cursor:pointer;padding:8px 2px}
+/* Página do app: botão principal, história e serviços */
+.hero h1{font-size:clamp(38px,11vw,54px)}
+.hero .sub{font-size:18px;font-weight:700;color:var(--ink)}
+.hero-action{margin-top:22px}.hero-action small{display:block;margin-top:11px;font-size:12px;color:var(--muted)}
+.wait-submit.big{padding:16px 26px;font-size:16px;border-radius:15px}
+.wait-submit.big:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.story{display:flex;gap:17px;align-items:flex-start}.story .avatar{width:78px;height:78px;flex-shrink:0;margin:0;border-width:3px}
+.story p{margin:0 0 11px;font-size:14px;line-height:1.65;color:#e2d2ed}
+.end-action{text-align:center;margin-top:30px}
+.services{text-align:center;margin:30px 0 0;font-size:13px;line-height:1.7;color:var(--muted)}.services a{color:#eed0ff;font-weight:700}
+@media(max-width:420px){.story{flex-direction:column;align-items:center;text-align:center}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><a class="brand" href="../index.html" style="text-decoration:none">← VOLTAR AO INÍCIO</a><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
+<section class="hero" aria-label="Apresentação"><p class="eyebrow">O ORGANIZADOR DA VIDA REAL</p><h1>Vida em Debug</h1><p class="sub">Contas, tarefas e compromissos num lugar só, um dia por vez.</p><p class="lead">Pra quem vive com 27 abas abertas na cabeça e não precisa de mais um app cobrando perfeição. 💜</p><div class="hero-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Entrar na lista 💜</button><small>O app ainda está em teste. Eu te aviso quando abrir.</small></div></section>
+<div class="section-head">✦ O que ele organiza</div>
+<section class="cards" aria-label="O que o app faz">
+<div class="card"><h2>💸 Contas</h2><p>Veja o que vence, o que atrasou e quando o dinheiro pode faltar nos próximos meses.</p></div>
+<div class="card"><h2>📅 Compromissos</h2><p>Sua agenda e o vencimento das contas no mesmo calendário.</p></div>
+<div class="card"><h2>✅ Tarefas e projetos</h2><p>Tire as ideias da cabeça e escolha até 3 passos para focar no dia.</p></div>
+</section>
+<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><div class="thought" id="thought" aria-live="off">“Será que eu paguei aquele boleto?”</div><p class="intro-note">27 abas abertas e contando. 😂</p></section>
+<div class="section-head">✦ Quem está por trás</div>
+<section class="story" aria-label="Sobre a Thati"><div class="avatar" id="avatar">💜</div><div><p><strong>Prazer, eu sou a Thati! 👋</strong> Desenvolvedora, CLT, estudante, empreendedora e neurodivergente.</p><p>Criei o Vida em Debug pra minha própria rotina, pra lembrar dos boletos e compromissos e saber o que fazer primeiro.</p><p>Ele não promete resolver a sua vida. É um debug diário: um pouquinho por dia, sem precisar ser perfeito.</p><a class="cta" id="instagram-card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram →</a></div></section>
+<div class="end-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Quero testar 💜</button></div>
+<dialog id="lista-de-espera" class="waitlist" aria-labelledby="wait-title">
+<button type="button" class="wait-close" id="wait-close" aria-label="Fechar">✕</button>
+<div class="wait-inner">
+<h2 id="wait-title">🧠 Sua vida tem abas demais?</h2>
+<p>Entre na lista de interesse do Vida em Debug e seja uma das primeiras pessoas a testar! 💜</p>
+<form id="central-waitlist-form">
+<label for="wait-name">Seu nome <span aria-hidden="true">*</span></label><input id="wait-name" name="nome" required maxlength="100" autocomplete="name" placeholder="Como posso te chamar?">
+<label for="wait-email">Seu e-mail <span aria-hidden="true">*</span></label><input id="wait-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="voce@exemplo.com">
+<label for="wait-phone">Seu WhatsApp <span class="field-hint" style="display:inline">(opcional)</span></label><input id="wait-phone" name="whatsapp" type="tel" minlength="10" maxlength="25" autocomplete="tel" placeholder="+55 (11) 99999-9999">
+<fieldset><legend>O que você mais gostaria de organizar?</legend><p class="field-hint">Opcional. Pode marcar quantas opções quiser.</p>
+<label class="check"><input type="checkbox" name="interesse" value="Tarefas e compromissos"> Tarefas e compromissos</label>
+<label class="check"><input type="checkbox" name="interesse" value="Rotina e hábitos"> Rotina e hábitos</label>
+<label class="check"><input type="checkbox" name="interesse" value="Finanças pessoais"> Finanças pessoais</label>
+<label class="check"><input type="checkbox" name="interesse" value="Trabalho e projetos"> Trabalho e projetos</label>
+<label class="check"><input type="checkbox" name="interesse" value="Estudos e faculdade"> Estudos e faculdade</label>
+<label class="check"><input type="checkbox" name="interesse" value="Saúde e autocuidado"> Saúde e autocuidado</label>
+<label class="check"><input type="checkbox" name="interesse" value="Casa e responsabilidades domésticas"> Casa e responsabilidades domésticas</label>
+<label class="check"><input type="checkbox" name="interesse" value="Ideias que nunca saem do papel"> Ideias que nunca saem do papel</label>
+<label class="check"><input type="checkbox" name="interesse" value="Minha vida inteira! KKKK"> Minha vida inteira! KKKK</label>
+<label class="check"><input type="checkbox" id="wait-other-check" name="interesse" value="Outros"> Outros</label>
+<label for="wait-other" id="wait-other-label" hidden>Conta pra gente:</label><textarea id="wait-other" name="outros" rows="2" maxlength="500" placeholder="O que você gostaria de organizar?" hidden></textarea>
+</fieldset>
+<fieldset><legend>Autorização de contato</legend>
+<label class="check"><input type="checkbox" id="wait-consent" name="autorizacao" required aria-describedby="wait-consent-hint"> Autorizo receber contato sobre o Vida em Debug.</label>
+<p class="field-hint" id="wait-consent-hint">Marque para liberar o envio. Uso seus dados só para falar com você sobre o app. As respostas chegam no meu e-mail pelo Web3Forms, um serviço de formulários. Pra sair da lista ou apagar seus dados, é só me pedir pelo formulário de contato da página inicial.</p></fieldset>
+<input type="checkbox" id="wait-botcheck" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+<div class="wait-actions"><button class="wait-submit" type="submit" id="wait-submit" disabled>Quero entrar na lista 💜</button><button class="wait-cancel" type="button" id="wait-cancel">Agora não</button></div>
+</form>
+<div class="wait-done" role="status" aria-live="polite"><div class="done-emoji" aria-hidden="true">💜</div><h2>Recebi! Obrigada!</h2><p><span>Você está na lista do Vida em Debug!</span><span>Assim que tiver atualizações, te aviso por e-mail!</span></p><button type="button" class="wait-submit" id="wait-done-close">Fechar</button><br><a class="cta" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Seguir no Instagram →</a></div>
+</div></dialog>
+<footer>Feito com 💜, algumas ideias e 27 abas abertas.<br>© <span id="year"></span> Vida em Debug · V1</footer>
+</main><div class="notice" id="notice" role="status"></div>
+<script>
+// CONFIGURAÇÃO: formKey = chave gratuita do Web3Forms (web3forms.com). Com ela, o formulário envia as respostas direto para o seu e-mail.
+const CONFIG = { formKey: '58c0397f-f6a3-4674-ba2d-39a1fd3366cf', instagram: 'https://www.instagram.com/vidaemdebug/', foto: '../foto.jpg' };
+const thoughts=[
+'“Meu Deus, preciso responder meu WhatsApp!”',
+'“E se eu criar uma ferramenta só pra ouvir os áudios que eu recebo no WhatsApp?”',
+'“Tenho 37 abas abertas, 12 ideias novas e um boleto que vence hoje.”',
+'“Meu Deus, foi aniversário da minha amiga, nem mandei parabéns…”',
+'“Pera, eu já pedi aquele reembolso?”',
+'“E se eu automatizar isso? Deve dar pra fazer um app…”',
+'“Eu abri o computador pra fazer o quê mesmo?”',
+'“Preciso estudar… mas antes vou só arrumar minhas tarefas.”',
+'“Será que esse projeto vira uma renda extra?”',
+'“Tenho que responder aquele áudio de 4 minutos…”',
+'“Pera, quantas abas eu tenho abertas?”',
+'“Hoje eu vou terminar UM projeto. Um. Só um.”',
+'“Gente, tive outra ideia de aplicativo!”',
+'“Será que eu paguei aquele boleto?”',
+'Vou só pesquisar uma coisinha rapidinho… (3 horas depois)',
+'Será que eu consigo criar isso sozinha?',
+'Preciso dormir. Mas e se eu aproveitar pra adiantar aquele projeto?',
+'Meu Deus, eu tenho uma reunião em 15 minutos!',
+'Será que dá pra conectar tudo isso numa API?',
+'Eu precisava de dinheiro, não de mais uma ideia de negócio!',
+'Pera, eu não tinha começado a fazer outra coisa?',
+'E se eu criar um sistema pra organizar todos os sistemas que eu criei?'
+];
+const thought=document.getElementById('thought');let current=-1;
+for(let i=thoughts.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[thoughts[i],thoughts[j]]=[thoughts[j],thoughts[i]];}
+thought.textContent=thoughts[0];current=0;
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{thought.classList.add('fade');setTimeout(()=>{current=(current+1)%(thoughts.length+1);thought.textContent=current===thoughts.length?'ERRO 404: SILÊNCIO MENTAL NÃO ENCONTRADO. 😂':thoughts[current];thought.classList.remove('fade')},260)},2700)}
+document.getElementById('year').textContent=new Date().getFullYear();
+if(CONFIG.foto){const img=document.createElement('img');img.src=CONFIG.foto;img.alt='Foto da Thati';document.getElementById('avatar').replaceChildren(img)}
+function wire(id,url){const a=document.getElementById(id);if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.removeAttribute('data-pending')}}
+wire('instagram-card',CONFIG.instagram);
+let timeout;document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const n=document.getElementById('notice');n.textContent=a.dataset.pending==='cotacao'?'Cotação por WhatsApp: aguardando configurar o número de atendimento. 💜':'Lista de espera: aguardando configurar o formulário de inscrição. 💜';n.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>n.classList.remove('show'),3000)}));
+
+// Lista de espera: as respostas chegam no e-mail pelo Web3Forms.
+const otherCheck=document.getElementById('wait-other-check');
+const otherField=document.getElementById('wait-other');
+const otherLabel=document.getElementById('wait-other-label');
+otherCheck.addEventListener('change',()=>{otherField.hidden=!otherCheck.checked;otherLabel.hidden=!otherCheck.checked;otherField.required=otherCheck.checked;if(!otherCheck.checked)otherField.value=''});
+const lista=document.getElementById('lista-de-espera');const botoesLista=document.querySelectorAll('[data-abrir-lista]');
+function abrirLista(){if(!lista.open)lista.showModal()}
+function fecharLista(){if(lista.open)lista.close()}
+botoesLista.forEach(b=>b.addEventListener('click',abrirLista));
+document.getElementById('wait-close').addEventListener('click',fecharLista);
+document.getElementById('wait-cancel').addEventListener('click',fecharLista);
+lista.addEventListener('click',e=>{if(e.target===lista)fecharLista()});
+document.getElementById('wait-done-close').addEventListener('click',fecharLista);
+lista.addEventListener('close',()=>{
+  const inner=lista.querySelector('.wait-inner');
+  if(inner.classList.contains('is-done')){inner.classList.remove('is-done');const f=document.getElementById('central-waitlist-form');f.reset();
+    otherField.hidden=true;otherLabel.hidden=true;otherField.required=false;
+    const b=document.getElementById('wait-submit');b.disabled=true;b.textContent='Quero entrar na lista 💜'}
+});
+if(location.hash==='#lista-de-espera')abrirLista();
+const consent=document.getElementById('wait-consent');const enviar=document.getElementById('wait-submit');
+consent.addEventListener('change',()=>{enviar.disabled=!consent.checked});
+function showNotice(text){const n=document.getElementById('notice');n.textContent=text;n.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>n.classList.remove('show'),4000)}
+document.getElementById('central-waitlist-form').addEventListener('submit',async event=>{
+  event.preventDefault();
+  const form=event.currentTarget;
+  if(!form.reportValidity())return;
+  const selected=Array.from(form.querySelectorAll('input[name="interesse"]:checked')).map(input=>input.value==='Outros'?'Outros: '+otherField.value.trim():input.value);
+  const nome=document.getElementById('wait-name').value.trim();
+  const email=document.getElementById('wait-email').value.trim();
+  const fone=document.getElementById('wait-phone').value.trim();
+  const interesses=selected.join(', ')||'Não informado';
+  const autoriza=document.getElementById('wait-consent').checked?'Sim':'Não';
+  const button=form.querySelector('.wait-submit');
+  button.disabled=true;button.textContent='Enviando…';
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
+      access_key:CONFIG.formKey,
+      subject:'Nova inscrição: Vida em Debug',
+      from_name:'Site Vida em Debug',
+      botcheck:document.getElementById('wait-botcheck').checked,
+      Nome:nome,'E-mail':email||'Não informado',WhatsApp:fone||'Não informado','Quer organizar':interesses,'Autoriza novidades e convites':autoriza
+    })});
+    const data=await res.json();
+    if(!res.ok||!data.success)throw new Error('envio');
+    form.parentNode.classList.add('is-done');lista.scrollTop=0;
+  }catch(err){
+    button.disabled=false;button.textContent='Tentar de novo';
+    fecharLista();showNotice('Não consegui enviar agora. Suas respostas continuam no formulário, tente de novo daqui a pouco. 💜');
+  }
+});
+</script></body></html>
