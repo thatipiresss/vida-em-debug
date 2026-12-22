@@ -70,6 +70,8 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 .card p{text-wrap:pretty}
 .cel{display:none}@media(max-width:480px){.cel{display:inline}}
 </style>
+<!-- Contador de visitas da Vercel: só funciona com o Analytics ligado no painel. -->
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body><main class="wrap">
 <header class="top"><span class="brand">✦ VIDA EM DEBUG</span><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
@@ -118,8 +120,8 @@ const thought=document.getElementById('thought');let current=0;
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{thought.classList.add('fade');setTimeout(()=>{current=(current+1)%pensamentos.length;thought.textContent=pensamentos[current];thought.classList.toggle('ops',current%2===1);thought.classList.remove('fade')},260)},2700)}
 document.getElementById('year').textContent=new Date().getFullYear();
 if(CONFIG.foto){const img=document.createElement('img');img.src=CONFIG.foto;img.alt='Foto da Thati';document.getElementById('avatar').replaceChildren(img)}
-// Links antigos da lista de espera agora levam para a página do app.
-if(location.hash==='#lista-de-espera')location.replace('app/index.html#lista-de-espera');
+// Links antigos da lista de espera agora levam para a página de acesso.
+if(location.hash==='#lista-de-espera')location.replace('acessar/index.html');
 
 // Contato: a mensagem chega no e-mail pelo Web3Forms.
 const contato=document.getElementById('contato');const cForm=document.getElementById('contato-form');const cEnviar=document.getElementById('c-enviar');
