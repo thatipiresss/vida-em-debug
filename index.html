@@ -60,22 +60,17 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 .card.destaque h2{font-size:21px}.card.destaque p{font-size:14.5px}
 .card.destaque .botao{display:inline-block;margin-top:17px;padding:13px 20px;border-radius:13px;background:#d5b0ff;color:#241831;font-size:14px;font-weight:800}
 .waitlist textarea{resize:vertical;min-height:110px}
-/* Pensamentos abertos ao mesmo tempo, como abas */
-.abas{display:grid;gap:7px;margin:14px 0 13px;padding:11px;border:1px solid #8b69a8;border-radius:16px;background:#1b122699}
-.aba{display:flex;align-items:center;gap:9px;min-height:58px;padding:9px 12px;border-radius:10px;border:1px solid transparent;background:#ffffff12;transition:background .25s,border-color .25s;font-size:13.5px;font-weight:700;line-height:1.35;color:#f6edff}
-.aba:nth-child(2){margin-left:10px;margin-right:-4px}.aba:nth-child(3){margin-left:3px;margin-right:6px}
-.aba.ops{background:#ff7aa81f;border-color:#ff9dbf55;color:#ffdce8}
-.aba span:last-child{transition:opacity .25s,transform .25s}
-.aba.troca span:last-child{opacity:0;transform:translateY(5px)}
-.cards,.abas{grid-template-columns:minmax(0,1fr)}.aba span:last-child{min-width:0}
-@media(max-width:370px){.aba{min-height:74px;font-size:13px}}
+/* Pensamentos: uma frase por vez, pergunta e depois consequência. A altura já reserva a frase mais longa. */
+.thought{min-height:66px}.thought.ops{color:#ffc2d6}
+@media(max-width:370px){.thought{min-height:92px}}
+.cards{grid-template-columns:minmax(0,1fr)}
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style>
 </head>
 <body><main class="wrap">
 <header class="top"><span class="brand">✦ VIDA EM DEBUG</span><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
 <section class="hero" aria-label="Apresentação"><div class="avatar" id="avatar" aria-label="Espaço para a foto da Thati">💜</div><p class="eyebrow">PRAZER, EU SOU A</p><h1>Thati! <span aria-hidden="true">👋</span></h1><p class="sub">Dev, empreendedora e impulsiva.<br><span class="nw">Crio ferramentas pra organizar a vida real. 🧠</span></p><p class="lead">Tentando resolver meus próprios bugs e deixar a vida mais leve.<br>Se algo que eu descobrir ajudar a sua também, melhor ainda! 💜</p></section>
-<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 UM POUQUINHO DA MINHA CABEÇA</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei, agora vou ter que pagar juros. A consulta era hoje? Era ontem. O que eu ia fazer mesmo?</span><div class="abas" id="abas" aria-hidden="true"><div class="aba"><span>💸</span><span>Será que eu paguei aquela conta?</span></div><div class="aba ops"><span>📅</span><span>A consulta era ontem. Agora só tem vaga mês que vem!</span></div><div class="aba"><span>✅</span><span>O que eu ia fazer mesmo?</span></div></div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
+<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 UM POUQUINHO DA MINHA CABEÇA</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
 <div class="section-head">✦ Por onde começar?</div>
 <section class="cards" aria-label="Links e projetos">
 <a class="card destaque" href="app/index.html"><div class="card-top"><h2>🧠 Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de viver assim e criei um app pra tirar contas, compromissos e tarefas da cabeça.</p><p>Minha cabeça parece um navegador com 27 abas abertas. O app já me ajuda a fechar algumas. 👀</p><span class="botao">Clique aqui pra ver como →</span></a>
@@ -102,16 +97,19 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 <script>
 // CONFIGURAÇÃO: formKey = chave gratuita do Web3Forms (web3forms.com). Com ela, o formulário envia as respostas direto para o seu e-mail.
 const CONFIG = { formKey: '58c0397f-f6a3-4674-ba2d-39a1fd3366cf', foto: 'foto.jpg' };
-// Cada linha alterna pergunta e consequência: contas, compromissos e tarefas. Uma linha muda de cada vez.
-const pensamentosAbas=[
-['Será que eu paguei aquela conta?','Putz, não paguei a conta. Agora vou ter que pagar juros!','Quanto será que veio a fatura?','Como assim a fatura veio tudo isso?!','Esse mês o dinheiro dá?','Não deu. E ainda é dia 15…'],
-['A consulta era hoje?','A consulta era ontem. Agora só tem vaga mês que vem!','Que horas é a reunião mesmo?','A reunião começou faz 10 minutos!!','Eu marquei alguma coisa hoje?','Marquei duas coisas. No mesmo horário.'],
-['O que eu ia fazer mesmo?','Lembrei! Era pra ter entregado ontem.','Eu respondi aquele e-mail?','Respondi… só na minha cabeça.','Cadê aquela ideia que eu anotei?','Anotei num papel. E o papel sumiu.']];
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const abas=[...document.querySelectorAll('#abas .aba')],posicao=[0,1,0];let vez=0;
-  setInterval(()=>{const i=vez++%3,n=posicao[i]=(posicao[i]+1)%pensamentosAbas[i].length;abas[i].classList.add('troca');
-    setTimeout(()=>{abas[i].lastElementChild.textContent=pensamentosAbas[i][n];abas[i].classList.toggle('ops',n%2===1);abas[i].classList.remove('troca')},260)},1900);
-}
+// Pares de pergunta e consequência: conta, compromisso e tarefa, uma frase por vez.
+const pensamentos=[
+'Será que eu paguei aquela conta?','Putz, não paguei a conta. Agora vou ter que pagar juros!',
+'A consulta era hoje?','A consulta era ontem. Agora só tem vaga mês que vem!',
+'O que eu ia fazer mesmo?','Lembrei! Era pra ter entregado ontem.',
+'Quanto será que veio a fatura?','Como assim a fatura veio tudo isso?!',
+'Que horas é a reunião mesmo?','A reunião começou faz 10 minutos!!',
+'Eu respondi aquele e-mail?','Respondi… só na minha cabeça.',
+'Esse mês o dinheiro dá?','Não deu. E ainda é dia 15…',
+'Eu marquei alguma coisa hoje?','Marquei duas coisas. No mesmo horário.',
+'Cadê aquela ideia que eu anotei?','Anotei num papel. E o papel sumiu.'];
+const thought=document.getElementById('thought');let current=0;
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{thought.classList.add('fade');setTimeout(()=>{current=(current+1)%pensamentos.length;thought.textContent=pensamentos[current];thought.classList.toggle('ops',current%2===1);thought.classList.remove('fade')},260)},2700)}
 document.getElementById('year').textContent=new Date().getFullYear();
 if(CONFIG.foto){const img=document.createElement('img');img.src=CONFIG.foto;img.alt='Foto da Thati';document.getElementById('avatar').replaceChildren(img)}
 // Links antigos da lista de espera agora levam para a página do app.

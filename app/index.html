@@ -64,6 +64,10 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 .end-action{text-align:center;margin-top:30px}
 .services{text-align:center;margin:30px 0 0;font-size:13px;line-height:1.7;color:var(--muted)}.services a{color:#eed0ff;font-weight:700}
 @media(max-width:420px){.story{flex-direction:column;align-items:center;text-align:center}}
+/* Pensamentos: uma frase por vez, pergunta e depois consequência. A altura já reserva a frase mais longa. */
+.thought{min-height:66px}.thought.ops{color:#ffc2d6}
+@media(max-width:370px){.thought{min-height:92px}}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style>
 </head>
 <body><main class="wrap">
@@ -75,7 +79,7 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 <div class="card"><h2>📅 Compromissos</h2><p>Sua agenda e o vencimento das contas no mesmo calendário.</p></div>
 <div class="card"><h2>✅ Tarefas e projetos</h2><p>Tire as ideias da cabeça e escolha até 3 passos para focar no dia.</p></div>
 </section>
-<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><div class="thought" id="thought" aria-live="off">“Será que eu paguei aquele boleto?”</div><p class="intro-note">27 abas abertas e contando. 😂</p></section>
+<section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
 <div class="section-head">✦ Quem está por trás</div>
 <section class="story" aria-label="Sobre a Thati"><div class="avatar" id="avatar">💜</div><div><p><strong>Prazer, eu sou a Thati! 👋</strong> Desenvolvedora, CLT, estudante, empreendedora e neurodivergente.</p><p>Criei o Vida em Debug pra minha própria rotina, pra lembrar dos boletos e compromissos e saber o que fazer primeiro.</p><p>Ele não promete resolver a sua vida. É um debug diário: um pouquinho por dia, sem precisar ser perfeito.</p><a class="cta" id="instagram-card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram →</a></div></section>
 <div class="end-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Quero testar 💜</button></div>
@@ -114,34 +118,19 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 <script>
 // CONFIGURAÇÃO: formKey = chave gratuita do Web3Forms (web3forms.com). Com ela, o formulário envia as respostas direto para o seu e-mail.
 const CONFIG = { formKey: '58c0397f-f6a3-4674-ba2d-39a1fd3366cf', instagram: 'https://www.instagram.com/vidaemdebug/', foto: '../foto.jpg' };
-const thoughts=[
-'“Meu Deus, preciso responder meu WhatsApp!”',
-'“E se eu criar uma ferramenta só pra ouvir os áudios que eu recebo no WhatsApp?”',
-'“Tenho 37 abas abertas, 12 ideias novas e um boleto que vence hoje.”',
-'“Meu Deus, foi aniversário da minha amiga, nem mandei parabéns…”',
-'“Pera, eu já pedi aquele reembolso?”',
-'“E se eu automatizar isso? Deve dar pra fazer um app…”',
-'“Eu abri o computador pra fazer o quê mesmo?”',
-'“Preciso estudar… mas antes vou só arrumar minhas tarefas.”',
-'“Será que esse projeto vira uma renda extra?”',
-'“Tenho que responder aquele áudio de 4 minutos…”',
-'“Pera, quantas abas eu tenho abertas?”',
-'“Hoje eu vou terminar UM projeto. Um. Só um.”',
-'“Gente, tive outra ideia de aplicativo!”',
-'“Será que eu paguei aquele boleto?”',
-'Vou só pesquisar uma coisinha rapidinho… (3 horas depois)',
-'Será que eu consigo criar isso sozinha?',
-'Preciso dormir. Mas e se eu aproveitar pra adiantar aquele projeto?',
-'Meu Deus, eu tenho uma reunião em 15 minutos!',
-'Será que dá pra conectar tudo isso numa API?',
-'Eu precisava de dinheiro, não de mais uma ideia de negócio!',
-'Pera, eu não tinha começado a fazer outra coisa?',
-'E se eu criar um sistema pra organizar todos os sistemas que eu criei?'
-];
-const thought=document.getElementById('thought');let current=-1;
-for(let i=thoughts.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[thoughts[i],thoughts[j]]=[thoughts[j],thoughts[i]];}
-thought.textContent=thoughts[0];current=0;
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{thought.classList.add('fade');setTimeout(()=>{current=(current+1)%(thoughts.length+1);thought.textContent=current===thoughts.length?'ERRO 404: SILÊNCIO MENTAL NÃO ENCONTRADO. 😂':thoughts[current];thought.classList.remove('fade')},260)},2700)}
+// Pares de pergunta e consequência: conta, compromisso e tarefa, uma frase por vez.
+const pensamentos=[
+'Será que eu paguei aquela conta?','Putz, não paguei a conta. Agora vou ter que pagar juros!',
+'A consulta era hoje?','A consulta era ontem. Agora só tem vaga mês que vem!',
+'O que eu ia fazer mesmo?','Lembrei! Era pra ter entregado ontem.',
+'Quanto será que veio a fatura?','Como assim a fatura veio tudo isso?!',
+'Que horas é a reunião mesmo?','A reunião começou faz 10 minutos!!',
+'Eu respondi aquele e-mail?','Respondi… só na minha cabeça.',
+'Esse mês o dinheiro dá?','Não deu. E ainda é dia 15…',
+'Eu marquei alguma coisa hoje?','Marquei duas coisas. No mesmo horário.',
+'Cadê aquela ideia que eu anotei?','Anotei num papel. E o papel sumiu.'];
+const thought=document.getElementById('thought');let current=0;
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{thought.classList.add('fade');setTimeout(()=>{current=(current+1)%pensamentos.length;thought.textContent=pensamentos[current];thought.classList.toggle('ops',current%2===1);thought.classList.remove('fade')},260)},2700)}
 document.getElementById('year').textContent=new Date().getFullYear();
 if(CONFIG.foto){const img=document.createElement('img');img.src=CONFIG.foto;img.alt='Foto da Thati';document.getElementById('avatar').replaceChildren(img)}
 function wire(id,url){const a=document.getElementById(id);if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.removeAttribute('data-pending')}}
