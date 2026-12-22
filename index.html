@@ -92,7 +92,7 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 <label for="c-msg">O que você quer resolver? <span aria-hidden="true">*</span></label><textarea id="c-msg" name="mensagem" required maxlength="2000" placeholder="Ex.: todo mês eu copio os pedidos de um lugar pro outro…"></textarea>
 <p class="field-hint">Uso seus dados só para te responder. A mensagem chega no meu e-mail pelo Web3Forms, um serviço de formulários.</p>
 <input type="checkbox" id="c-botcheck" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-<div class="wait-actions"><button class="wait-submit" type="submit" id="c-enviar">Enviar 💜</button><button class="wait-cancel" type="button" data-fechar>Agora não</button></div>
+<div class="wait-actions"><button class="wait-submit" type="submit" id="c-enviar">Enviar</button><button class="wait-cancel" type="button" data-fechar>Agora não</button></div>
 </form>
 <div class="wait-done" role="status" aria-live="polite"><div class="done-emoji" aria-hidden="true">💜</div><h2>Recebi! Obrigada!</h2><p>Vou ler com calma e te respondo por e-mail.</p><button type="button" class="wait-submit" data-fechar>Fechar</button></div>
 </div></dialog>
@@ -127,7 +127,7 @@ let timeout;function showNotice(text){const n=document.getElementById('notice');
 document.getElementById('abrir-contato').addEventListener('click',()=>contato.showModal());
 contato.querySelectorAll('[data-fechar]').forEach(b=>b.addEventListener('click',()=>contato.close()));
 contato.addEventListener('click',e=>{if(e.target===contato)contato.close()});
-contato.addEventListener('close',()=>{const inner=contato.querySelector('.wait-inner');if(inner.classList.contains('is-done')){inner.classList.remove('is-done');cForm.reset();cEnviar.disabled=false;cEnviar.textContent='Enviar 💜'}});
+contato.addEventListener('close',()=>{const inner=contato.querySelector('.wait-inner');if(inner.classList.contains('is-done')){inner.classList.remove('is-done');cForm.reset();cEnviar.disabled=false;cEnviar.textContent='Enviar'}});
 cForm.addEventListener('submit',async event=>{
   event.preventDefault();
   const valor=id=>document.getElementById(id).value.trim();
@@ -146,7 +146,7 @@ cForm.addEventListener('submit',async event=>{
     contato.querySelector('.wait-inner').classList.add('is-done');contato.scrollTop=0;
   }catch(err){
     cEnviar.disabled=false;cEnviar.textContent='Tentar de novo';
-    contato.close();showNotice('Não consegui enviar agora. Sua mensagem continua no formulário, tente de novo daqui a pouco. 💜');
+    contato.close();showNotice('Não consegui enviar agora. Sua mensagem continua no formulário, tente de novo daqui a pouco.');
   }
 });
 </script></body></html>

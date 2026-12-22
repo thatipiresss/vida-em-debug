@@ -77,7 +77,7 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 </head>
 <body><main class="wrap">
 <header class="top"><a class="brand" href="../index.html" style="text-decoration:none">← VOLTAR AO INÍCIO</a><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
-<section class="hero" aria-label="Apresentação"><p class="eyebrow">O ORGANIZADOR DA VIDA REAL</p><h1>Vida em Debug</h1><p class="sub">Contas, tarefas e compromissos num lugar só, um&nbsp;dia&nbsp;por&nbsp;vez.</p><p class="lead">Pra quem vive com a cabeça lotada e não precisa de mais um app cobrando&nbsp;perfeição.&nbsp;💜</p><div class="hero-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Entrar na lista 💜</button><small>O app ainda está em teste. Eu te aviso quando abrir.</small></div></section>
+<section class="hero" aria-label="Apresentação"><p class="eyebrow">O ORGANIZADOR DA VIDA REAL</p><h1>Vida em Debug</h1><p class="sub">Contas, tarefas e compromissos num lugar só, um&nbsp;dia&nbsp;por&nbsp;vez.</p><p class="lead">Pra quem vive com a cabeça lotada e não precisa de mais um app cobrando&nbsp;perfeição.</p><div class="hero-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Entrar na lista</button><small>O app ainda está em teste. Eu te aviso quando abrir.</small></div></section>
 <div class="section-head">✦ O que ele organiza</div>
 <section class="cards" aria-label="O que o app faz">
 <div class="card"><h2><span class="ic" aria-hidden="true">💸</span>Contas</h2><p>Veja o que vence, o que atrasou e quando o dinheiro pode faltar nos próximos&nbsp;meses.</p></div>
@@ -87,12 +87,12 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 <section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 SE A SUA CABEÇA TAMBÉM É ASSIM…</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não&nbsp;encontrado.&nbsp;😂</p></section>
 <div class="section-head">✦ Quem está por trás</div>
 <section class="story" aria-label="Sobre a Thati"><div class="avatar" id="avatar">💜</div><div><p><strong>Prazer, eu sou a&nbsp;Thati!&nbsp;👋</strong> Desenvolvedora, CLT, estudante, empreendedora e neurodivergente.</p><p>Criei o Vida em Debug pra minha própria rotina, pra lembrar dos boletos e compromissos e saber o&nbsp;que&nbsp;fazer&nbsp;primeiro.</p><p><strong>Nenhum app vai resolver a sua vida. Nem este.</strong> Mas ele te ajuda a esvaziar a mente e a parar de depender só da&nbsp;memória.</p><p><strong>O debug é diário, e quem faz é você:</strong> abrir o app, anotar o que está pesando e escolher o próximo passo. Um pouquinho por dia, sem precisar ser&nbsp;perfeito.</p><a class="cta" id="instagram-card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Acompanhar no Instagram →</a></div></section>
-<div class="end-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Quero testar 💜</button></div>
+<div class="end-action"><button type="button" class="wait-submit big" data-abrir-lista aria-haspopup="dialog">Quero testar</button></div>
 <dialog id="lista-de-espera" class="waitlist" aria-labelledby="wait-title">
 <button type="button" class="wait-close" id="wait-close" aria-label="Fechar">✕</button>
 <div class="wait-inner">
 <h2 id="wait-title">🧠 Sua cabeça também vive lotada?</h2>
-<p>Entre na lista de interesse do Vida em Debug e seja uma das primeiras pessoas a&nbsp;testar!&nbsp;💜</p>
+<p>Entre na lista de interesse do Vida em Debug e seja uma das primeiras pessoas a&nbsp;testar!</p>
 <form id="central-waitlist-form">
 <label for="wait-name">Seu nome <span aria-hidden="true">*</span></label><input id="wait-name" name="nome" required maxlength="100" autocomplete="name" placeholder="Como posso te chamar?">
 <label for="wait-email">Seu e-mail <span aria-hidden="true">*</span></label><input id="wait-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="voce@exemplo.com">
@@ -114,7 +114,7 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 <label class="check"><input type="checkbox" id="wait-consent" name="autorizacao" required aria-describedby="wait-consent-hint"> Autorizo receber contato sobre o Vida em Debug.</label>
 <p class="field-hint" id="wait-consent-hint">Marque para liberar o envio. Uso seus dados só para falar com você sobre o app. As respostas chegam no meu e-mail pelo Web3Forms, um serviço de formulários. Pra sair da lista ou apagar seus dados, é só me pedir pelo formulário de contato da página inicial.</p></fieldset>
 <input type="checkbox" id="wait-botcheck" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
-<div class="wait-actions"><button class="wait-submit" type="submit" id="wait-submit" disabled>Quero entrar na lista 💜</button><button class="wait-cancel" type="button" id="wait-cancel">Agora não</button></div>
+<div class="wait-actions"><button class="wait-submit" type="submit" id="wait-submit" disabled>Quero entrar na lista</button><button class="wait-cancel" type="button" id="wait-cancel">Agora não</button></div>
 </form>
 <div class="wait-done" role="status" aria-live="polite"><div class="done-emoji" aria-hidden="true">💜</div><h2>Recebi! Obrigada!</h2><p><span>Você está na lista do Vida em Debug!</span><span>Assim que tiver atualizações, te aviso por e-mail!</span></p><button type="button" class="wait-submit" id="wait-done-close">Fechar</button><br><a class="cta" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer">Seguir no Instagram →</a></div>
 </div></dialog>
@@ -142,7 +142,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
 if(CONFIG.foto){const img=document.createElement('img');img.src=CONFIG.foto;img.alt='Foto da Thati';document.getElementById('avatar').replaceChildren(img)}
 function wire(id,url){const a=document.getElementById(id);if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.removeAttribute('data-pending')}}
 wire('instagram-card',CONFIG.instagram);
-let timeout;document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const n=document.getElementById('notice');n.textContent=a.dataset.pending==='cotacao'?'Cotação por WhatsApp: aguardando configurar o número de atendimento. 💜':'Lista de espera: aguardando configurar o formulário de inscrição. 💜';n.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>n.classList.remove('show'),3000)}));
+let timeout;document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const n=document.getElementById('notice');n.textContent=a.dataset.pending==='cotacao'?'Cotação por WhatsApp: aguardando configurar o número de atendimento.':'Lista de espera: aguardando configurar o formulário de inscrição.';n.classList.add('show');clearTimeout(timeout);timeout=setTimeout(()=>n.classList.remove('show'),3000)}));
 
 // Lista de espera: as respostas chegam no e-mail pelo Web3Forms.
 const otherCheck=document.getElementById('wait-other-check');
@@ -161,7 +161,7 @@ lista.addEventListener('close',()=>{
   const inner=lista.querySelector('.wait-inner');
   if(inner.classList.contains('is-done')){inner.classList.remove('is-done');const f=document.getElementById('central-waitlist-form');f.reset();
     otherField.hidden=true;otherLabel.hidden=true;otherField.required=false;
-    const b=document.getElementById('wait-submit');b.disabled=true;b.textContent='Quero entrar na lista 💜'}
+    const b=document.getElementById('wait-submit');b.disabled=true;b.textContent='Quero entrar na lista'}
 });
 if(location.hash==='#lista-de-espera')abrirLista();
 const consent=document.getElementById('wait-consent');const enviar=document.getElementById('wait-submit');
@@ -192,7 +192,7 @@ document.getElementById('central-waitlist-form').addEventListener('submit',async
     form.parentNode.classList.add('is-done');lista.scrollTop=0;
   }catch(err){
     button.disabled=false;button.textContent='Tentar de novo';
-    fecharLista();showNotice('Não consegui enviar agora. Suas respostas continuam no formulário, tente de novo daqui a pouco. 💜');
+    fecharLista();showNotice('Não consegui enviar agora. Suas respostas continuam no formulário, tente de novo daqui a pouco.');
   }
 });
 </script></body></html>
