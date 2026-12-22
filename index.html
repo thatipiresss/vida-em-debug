@@ -29,9 +29,9 @@
 .hero h1,.hero .sub,.hero .lead{text-wrap:balance}
 .eyebrow{padding-left:.16em}
 .sub{line-height:1.5}
-.sub .nw{white-space:nowrap;font-size:clamp(13px,3.7vw,15px)}
 .intro-note{text-wrap:balance}
-.hero .lead{max-width:500px}
+.hero .sub{font-size:16px;font-weight:700;color:#f1e3ff}.hero .lead{max-width:430px}
+@media(max-width:480px){.hero .sub{font-size:clamp(13px,3.9vw,15px)}.hero .lead{max-width:310px;font-size:14.5px}}
 .cta-row{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}
 .cta-row .cta{margin-top:0;padding:8px 0 3px}
 .cta.alt{color:#d0bfdc;border-bottom-color:#74528e;font-weight:700}
@@ -56,9 +56,9 @@ body:has(dialog.waitlist[open]){overflow:hidden}
 /* Cartões da página principal */
 button.card{width:100%;font:inherit;text-align:left;cursor:pointer}
 button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-color:#d2a7ff;outline:none}
-.cards .card.destaque{padding:25px 21px 24px;border-color:#a87cc9;background:linear-gradient(125deg,#6a4391,#3a2450)}
-.card.destaque h2{font-size:21px}.card.destaque p{font-size:14.5px}
-.card.destaque .botao{display:inline-block;margin-top:17px;padding:13px 20px;border-radius:13px;background:#d5b0ff;color:#241831;font-size:14px;font-weight:800}
+/* Todos os cartões com a mesma cor */
+.cards .card{background:linear-gradient(125deg,#543575,#332046);border-color:#74528e}
+.cards .card:hover,.cards .card:focus-visible{border-color:#d2a7ff}
 .waitlist textarea{resize:vertical;min-height:110px}
 /* Pensamentos: uma frase por vez, pergunta e depois consequência. A altura já reserva a frase mais longa. */
 .thought{min-height:66px}.thought.ops{color:#ffc2d6}
@@ -69,19 +69,19 @@ button.card:hover,button.card:focus-visible{transform:translateY(-2px);border-co
 </head>
 <body><main class="wrap">
 <header class="top"><span class="brand">✦ VIDA EM DEBUG</span><span class="status"><span class="dot"></span> versão beta da vida adulta</span></header>
-<section class="hero" aria-label="Apresentação"><div class="avatar" id="avatar" aria-label="Espaço para a foto da Thati">💜</div><p class="eyebrow">PRAZER, EU SOU A</p><h1>Thati! <span aria-hidden="true">👋</span></h1><p class="sub">Dev, empreendedora e impulsiva.<br><span class="nw">Crio ferramentas pra organizar a vida real. 🧠</span></p><p class="lead">Tentando resolver meus próprios bugs e deixar a vida mais leve.<br>Se algo que eu descobrir ajudar a sua também, melhor ainda! 💜</p></section>
+<section class="hero" aria-label="Apresentação"><div class="avatar" id="avatar" aria-label="Espaço para a foto da Thati">💜</div><p class="eyebrow">PRAZER, EU SOU A</p><h1>Thati! <span aria-hidden="true">👋</span></h1><p class="sub">Dev, empreendedora e impulsiva.<br>Crio ferramentas pra organizar a vida real.</p><p class="lead">Tentando resolver meus próprios bugs e deixar a vida mais leve. Se algo que eu descobrir ajudar a sua também, melhor ainda! 💜</p></section>
 <section class="thoughts" aria-label="Um pedacinho da minha cabeça"><div class="thoughts-head"><span>🧠 UM POUQUINHO DA MINHA CABEÇA</span></div><span class="so-leitor">Será que eu paguei aquela conta? Putz, não paguei a conta. Agora vou ter que pagar juros! A consulta era hoje? A consulta era ontem.</span><div class="thought" id="thought" aria-hidden="true">Será que eu paguei aquela conta?</div><p class="intro-note">Erro 404: silêncio mental não encontrado. 😂</p></section>
 <div class="section-head">✦ Por onde começar?</div>
 <section class="cards" aria-label="Links e projetos">
-<a class="card destaque" href="app/index.html"><div class="card-top"><h2>🧠 Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de depender da minha cabeça pra lembrar de tudo. Ela parece um navegador com 27 abas abertas!</p><p>Aí criei um app pra guardar contas, compromissos e tarefas. Ele já me ajuda a fechar algumas dessas abas. 👀</p><span class="botao">Clique aqui pra ver como →</span></a>
-<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2>⚙️ Automações para você ou seu negócio</h2><span class="arrow">→</span></div><p>Tem uma tarefa que se repete todo dia? Me conta e eu vejo se dá pra automatizar.</p><span class="cta">Contar por e-mail →</span></button>
-<a class="card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer"><div class="card-top"><h2>📸 Minha vida em debug</h2><span class="arrow">↗</span></div><p>Vida real, rotina, trabalho, projetos, aprendizados e os bugs que aparecem pelo caminho.</p><span class="cta">Seguir no Instagram →</span></a>
+<a class="card destaque" href="app/index.html"><div class="card-top"><h2>📱 Vida em Debug, o app</h2><span class="arrow">→</span></div><p>Cansei de depender da minha cabeça pra lembrar de tudo. Ela parece um navegador com 27 abas abertas!</p><p>Aí criei um app pra guardar contas, compromissos e tarefas. Ele já me ajuda a fechar algumas dessas abas. 👀</p><span class="cta">Clique aqui pra ver como →</span></a>
+<button type="button" class="card" id="abrir-contato" aria-haspopup="dialog"><div class="card-top"><h2>⚙️ Automações sob medida</h2><span class="arrow">→</span></div><p>Sabe aquela tarefa chata que você repete todo santo dia? Talvez o computador possa fazer no seu lugar. Vale pra você e pro seu negócio.</p><span class="cta">Me conta qual é a sua →</span></button>
+<a class="card" href="https://www.instagram.com/vidaemdebug/" target="_blank" rel="noopener noreferrer"><div class="card-top"><h2>📸 Bastidores no Instagram</h2><span class="arrow">↗</span></div><p>Minha rotina, meus bugs e o app tomando forma. A vida real, do jeito que ela é.</p><span class="cta">Me acompanha por lá →</span></a>
 </section>
 <dialog id="contato" class="waitlist" aria-labelledby="contato-titulo">
 <button type="button" class="wait-close" data-fechar aria-label="Fechar">✕</button>
 <div class="wait-inner">
 <h2 id="contato-titulo">⚙️ Me conta o que você precisa</h2>
-<p>Sua mensagem chega no meu e-mail e eu respondo por lá.</p>
+<p>São só 3 campos rapidinhos. Eu leio e te respondo por e-mail.</p>
 <form id="contato-form">
 <label for="c-nome">Seu nome <span aria-hidden="true">*</span></label><input id="c-nome" name="nome" required maxlength="100" autocomplete="name" placeholder="Como posso te chamar?">
 <label for="c-email">Seu e-mail <span aria-hidden="true">*</span></label><input id="c-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="voce@exemplo.com">
